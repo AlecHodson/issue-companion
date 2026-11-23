@@ -780,7 +780,7 @@ const NURSERY_LIST = [
 ];
 const MGMT_LIST = [
   {name:"Pav Bilkhu",nursery:"BlueWater Area",title:"Area Manager",isHR:true,canViewDashboard:true,zone:"BlueWater",email:"pav.bilkhu@completechildcare.co.uk"},
-  {name:"GreenWood Area Manager",nursery:"Greenwood Area",title:"Area Manager",isHR:true,canViewDashboard:true,zone:"Greenwood",email:"Leanne.Maynard@completechildcare.co.uk"},
+  {name:"GreenWood Area Manager",nursery:"Greenwood Area",title:"Area Manager",isHR:true,canViewDashboard:true,zone:"Greenwood",email:"Emma.McIntyre@completechildcare.co.uk"},
   {name:"Ellie Richards",nursery:"Head Office",title:"Compliance Lead",isHR:true,canViewDashboard:true,zone:"all",email:"Ellie.Richards@completechildcare.co.uk"},
   {name:"Emma McIntyre",nursery:"Head Office",title:"Chief Commercial Officer",isHR:true,canViewDashboard:true,zone:"all",email:"Emma.McIntyre@completechildcare.co.uk"},
   {name:"Alec Hodson",nursery:"Head Office",title:"Group Chief Executive",isHR:true,canViewDashboard:true,zone:"all",email:"alec.hodson@completechildcare.co.uk"},
@@ -1656,7 +1656,7 @@ async function notifyOnSubmit(issue){
   const level=issue.governingRating;
   const recipients=[];
   // Always notify the relevant area manager
-  const amEmail = issue.zone==='BlueWater' ? 'pav.bilkhu@completechildcare.co.uk' : 'Leanne.Maynard@completechildcare.co.uk';
+  const amEmail = issue.zone==='BlueWater' ? 'pav.bilkhu@completechildcare.co.uk' : 'Emma.McIntyre@completechildcare.co.uk';
 
   if(issue.cat==='05'){
     // Premises & maintenance: Simon Hasler + Area Manager always; Alec only if critical/emergency
@@ -2228,7 +2228,7 @@ async function postReply(issueId){
         notifyEmail = issue.loggedByEmail;
       } else {
         // Nursery manager replied — notify the relevant AM + compliance
-        const amEmail = issue.zone==='BlueWater' ? 'pav.bilkhu@completechildcare.co.uk' : 'Leanne.Maynard@completechildcare.co.uk';
+        const amEmail = issue.zone==='BlueWater' ? 'pav.bilkhu@completechildcare.co.uk' : 'Emma.McIntyre@completechildcare.co.uk';
         notifyEmail = amEmail;
       }
       if(notifyEmail){
