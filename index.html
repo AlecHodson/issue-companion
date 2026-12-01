@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Issue Companion — Complete Childcare Group</title>
+<title>Issue Companion â Complete Childcare Group</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -338,7 +338,7 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
     <div class="notice red" style="margin-bottom:20px;">Response target: <strong>within 2 hours.</strong> Use only when there is an immediate risk to children, staff, or regulatory standing.</div>
     <label class="field-label">Confirm: describe the immediate risk in one sentence</label>
     <div class="resolution-form">
-      <textarea id="criticalNote" placeholder="e.g. Fire door self-closer failed — room unprotected, engineer not available until tomorrow."></textarea>
+      <textarea id="criticalNote" placeholder="e.g. Fire door self-closer failed â room unprotected, engineer not available until tomorrow."></textarea>
     </div>
     <div class="btn-row" style="margin-top:14px;">
       <button class="btn-danger" onclick="confirmCriticalEscalation()">Send critical alert now</button>
@@ -369,9 +369,9 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
   <!-- SIDEBAR -->
   <div id="sidebar">
     <div class="brand"><img src="https://www.completechildcare.co.uk/img/logo.png" alt="Complete Childcare Group" /></div>
-    <div class="brand-sub">Issue Companion — Operations &amp; Compliance</div>
+    <div class="brand-sub">Issue Companion â Operations &amp; Compliance</div>
     <div class="who-box" id="whoBox">
-      <strong id="sessionUserName">—</strong>
+      <strong id="sessionUserName">â</strong>
       <span id="sessionNursery"></span>
     </div>
     <div class="nav-section">Main</div>
@@ -392,16 +392,16 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
       <span class="sc-label">Email summary report<span class="sc-sub">Management only</span></span>
     </button>
     <button class="sidebar-copilot-btn" onclick="openCopilotFromSidebar()">
-      <span class="sc-icon">🤖</span>
+      <span class="sc-icon">ð¤</span>
       <span class="sc-label">Get Copilot guidance
         <span class="sc-sub">AI policy &amp; triage assistant</span>
       </span>
     </button>
     <div class="companion-link">
       <a href="https://alechodson.github.io/hr-companion/" target="_blank" style="display:flex;align-items:center;gap:9px;padding:10px 12px;background:rgba(255,255,255,0.08);border-radius:8px;text-decoration:none;color:#C4B4DC;font-size:12.5px;font-weight:600;transition:background .12s;" onmouseover="this.style.background='rgba(255,255,255,0.14)'" onmouseout="this.style.background='rgba(255,255,255,0.08)'">
-        <span style="font-size:16px;">🧑‍💼</span>
+        <span style="font-size:16px;">ð§âð¼</span>
         <span>HR Companion</span>
-        <span style="margin-left:auto;font-size:10px;opacity:0.7;">↗</span>
+        <span style="margin-left:auto;font-size:10px;opacity:0.7;">â</span>
       </a>
     </div>
     <button class="signout-btn" onclick="clearIdentity()">Sign out</button>
@@ -413,7 +413,7 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
     <!-- ===== LOG AN ISSUE ===== -->
     <div class="page active" id="page-log">
       <div class="page-header">
-        <div class="page-eyebrow">Issue Companion — Operations, Quality &amp; Compliance</div>
+        <div class="page-eyebrow">Issue Companion â Operations, Quality &amp; Compliance</div>
         <div class="page-header-row">
           <div>
             <h1>Log it. Get guidance. Escalate only when it matters.</h1>
@@ -431,7 +431,7 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
         <span class="search-icon">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         </span>
-        <input type="text" id="searchBox" placeholder='Search before logging — e.g. "fire door", "expired DBS", "ratio breach"' oninput="handleSearch(this.value)">
+        <input type="text" id="searchBox" placeholder='Search before logging â e.g. "fire door", "expired DBS", "ratio breach"' oninput="handleSearch(this.value)">
       </div>
       <div id="searchResults" style="display:none;margin-bottom:20px;"></div>
 
@@ -441,14 +441,14 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
         <span style="font-size:12px;color:var(--grey);">9 categories</span>
       </div>
       <div class="tiles-grid" id="catTiles">
-        <div class="cat-tile" data-cat="01" data-name="Safeguarding — operational" onclick="selectCat(this)"><span class="tag">01</span><h3>Safeguarding — operational</h3><p>Building security, visitor access, site perimeter</p></div>
+        <div class="cat-tile" data-cat="01" data-name="Safeguarding â operational" onclick="selectCat(this)"><span class="tag">01</span><h3>Safeguarding â operational</h3><p>Building security, visitor access, site perimeter</p></div>
         <div class="cat-tile" data-cat="02" data-name="Health &amp; safety" onclick="selectCat(this)"><span class="tag">02</span><h3>Health &amp; safety</h3><p>Accidents, near misses, hazards, fire, food safety</p></div>
         <div class="cat-tile" data-cat="03" data-name="Ratios &amp; cover" onclick="selectCat(this)"><span class="tag">03</span><h3>Ratios &amp; cover</h3><p>Operational staffing coverage on the day</p></div>
         <div class="cat-tile" data-cat="04" data-name="Standards &amp; quality" onclick="selectCat(this)"><span class="tag">04</span><h3>Standards &amp; quality</h3><p>Observed practice, EYFS compliance gaps</p></div>
         <div class="cat-tile" data-cat="05" data-name="Premises &amp; maintenance" onclick="selectCat(this)"><span class="tag">05</span><h3>Premises &amp; maintenance</h3><p>Building defects, equipment failure</p></div>
         <div class="cat-tile" data-cat="06" data-name="Compliance documentation" onclick="selectCat(this)"><span class="tag">06</span><h3>Compliance documentation</h3><p>Missing DBS checks, expired certifications</p></div>
         <div class="cat-tile" data-cat="07" data-name="Data protection incident" onclick="selectCat(this)"><span class="tag">07</span><h3>Data protection incident</h3><p>Lost device, misdirected email, access issue</p></div>
-        <div class="cat-tile" data-cat="08" data-name="Complaint — compliance" onclick="selectCat(this)"><span class="tag">08</span><h3>Complaint — compliance</h3><p>Parent or family complaint with a compliance angle</p></div>
+        <div class="cat-tile" data-cat="08" data-name="Complaint â compliance" onclick="selectCat(this)"><span class="tag">08</span><h3>Complaint â compliance</h3><p>Parent or family complaint with a compliance angle</p></div>
         <div class="cat-tile" data-cat="09" data-name="Other" onclick="selectCat(this)"><span class="tag">09</span><h3>Other</h3><p>Anything that doesn't fit above</p></div>
       </div>
 
@@ -465,7 +465,7 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
         <div class="urgency-row" id="urgencyRow">
           <div class="urgency-pill" data-level="low" onclick="selectUrgency(this)">Low<span class="pill-sub">Monitor only</span></div>
           <div class="urgency-pill" data-level="medium" onclick="selectUrgency(this)">Medium<span class="pill-sub">This week</span></div>
-          <div class="urgency-pill" data-level="high" onclick="selectUrgency(this)">High<span class="pill-sub">24–48 hrs</span></div>
+          <div class="urgency-pill" data-level="high" onclick="selectUrgency(this)">High<span class="pill-sub">24â48 hrs</span></div>
           <div class="urgency-pill" data-level="critical" onclick="selectUrgency(this)">Critical<span class="pill-sub">Immediate risk</span></div>
         </div>
 
@@ -500,7 +500,7 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
           <div class="decision-row">
             <div class="decision-card resolve">
               <h5>&#10003; Actioned, monitoring</h5>
-              <p>Interim steps taken. Keeping this open and logged — no escalation needed right now.</p>
+              <p>Interim steps taken. Keeping this open and logged â no escalation needed right now.</p>
               <button class="btn-green" onclick="markActioned()">Mark as actioned</button>
             </div>
             <div class="decision-card escalate">
@@ -543,19 +543,19 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
       </div>
 
       <div class="card">
-        <p class="card-title">When to escalate — at a glance</p>
+        <p class="card-title">When to escalate â at a glance</p>
         <p class="card-sub">Use this as a quick reference before submitting an issue.</p>
         <table class="routing-table">
           <tr><th>Rating</th><th>What it means</th><th>Response target</th><th>Who's notified</th></tr>
           <tr><td><span class="badge badge-low">Low</span></td><td>No immediate risk. Monitor and review.</td><td>7 days to resolve</td><td>You only (logged)</td></tr>
-          <tr><td><span class="badge badge-medium">Medium</span></td><td>Needs attention this week.</td><td>3 working days</td><td>Area Manager → Emma McIntyre (if unresolved)</td></tr>
-          <tr><td><span class="badge badge-high">High</span></td><td>Needs action within 24–48 hours.</td><td>48 hours</td><td>Area Manager → Emma McIntyre (if unresolved)</td></tr>
-          <tr><td><span class="badge badge-critical">Critical</span></td><td>Immediate risk — children, staff, or regulatory standing.</td><td>2 hours</td><td>Emma McIntyre (CCO) + Alec Hodson — email &amp; Teams</td></tr>
+          <tr><td><span class="badge badge-medium">Medium</span></td><td>Needs attention this week.</td><td>3 working days</td><td>Area Manager â Emma McIntyre (if unresolved)</td></tr>
+          <tr><td><span class="badge badge-high">High</span></td><td>Needs action within 24â48 hours.</td><td>48 hours</td><td>Area Manager â Emma McIntyre (if unresolved)</td></tr>
+          <tr><td><span class="badge badge-critical">Critical</span></td><td>Immediate risk â children, staff, or regulatory standing.</td><td>2 hours</td><td>Emma McIntyre (CCO) + Alec Hodson â email &amp; Teams</td></tr>
         </table>
       </div>
 
       <div class="card">
-        <p class="card-title">Critical severity indicators — know these</p>
+        <p class="card-title">Critical severity indicators â know these</p>
         <p class="card-sub">If any of these phrases apply to your situation, the issue is likely Critical.</p>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:13px;">
           <div><strong style="color:var(--red);">Health &amp; Safety</strong><br>Fire door failed, gas leak, flood, structural damage, child injured, ambulance, RIDDOR, evacuation, intruder, lock-in/out</div>
@@ -569,18 +569,18 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
         <p class="card-title">Key contacts</p>
         <table class="routing-table">
           <tr><th>Role</th><th>Person</th><th>Covers</th></tr>
-          <tr><td>Group CEO / DPO</td><td>Alec Hodson</td><td>Ultimate escalation — all unresolved critical issues with compliance, safeguarding or litigation aspects; Data Protection (DPO); Estates</td></tr>
-          <tr><td>EA to Group CEO</td><td>Louise Medley</td><td>Secondary contact for all escalations — <a href="mailto:louise.medley@completechildcare.co.uk">louise.medley@completechildcare.co.uk</a></td></tr>
-          <tr><td>Chief Commercial Officer</td><td>Emma McIntyre</td><td>Intermediate escalation for all categories (Tier 3) — receives unresolved issues from Area Managers across all 9 categories</td></tr>
+          <tr><td>Group CEO / DPO</td><td>Alec Hodson</td><td>Ultimate escalation â all unresolved critical issues with compliance, safeguarding or litigation aspects; Data Protection (DPO); Estates</td></tr>
+          <tr><td>EA to Group CEO</td><td>Louise Medley</td><td>Secondary contact for all escalations â <a href="mailto:louise.medley@completechildcare.co.uk">louise.medley@completechildcare.co.uk</a></td></tr>
+          <tr><td>Chief Commercial Officer</td><td>Emma McIntyre</td><td>Intermediate escalation for all categories (Tier 3) â receives unresolved issues from Area Managers across all 9 categories</td></tr>
           <tr><td>Compliance Lead</td><td>Ellie Richards</td><td>Safeguarding, H&amp;S, Standards, Compliance docs</td></tr>
-          <tr><td>Area Manager — BlueWater</td><td>Pav Bilkhu</td><td>Abacus, Bees Knees, Northumberland, Smart Tots, Saltway, Cedars, Boot Farm, Lower Earley, Our Den</td></tr>
-          <tr><td>Area Manager — Greenwood</td><td>GreenWood Area Manager</td><td>Bramley Wood, Finchampstead, Happitots, Hazebrouck, Kingsclere, Merrydale, Stepping Stones, Woosehill</td></tr>
+          <tr><td>Area Manager â BlueWater</td><td>Pav Bilkhu</td><td>Abacus, Bees Knees, Northumberland, Smart Tots, Saltway, Cedars, Boot Farm, Lower Earley, Our Den</td></tr>
+          <tr><td>Area Manager â Greenwood</td><td>GreenWood Area Manager</td><td>Bramley Wood, Finchampstead, Happitots, Hazebrouck, Kingsclere, Merrydale, Stepping Stones, Woosehill</td></tr>
         </table>
       </div>
 
       <div class="card">
         <p class="card-title">If Copilot can't find a match</p>
-        <p style="font-size:13.5px;color:var(--ink);">When Copilot flags a <strong>content gap</strong> (no confident policy match), the issue is still logged and you'll be told to contact your Area Manager directly. These gaps are reviewed monthly to update the knowledge base — so your log still helps even if guidance is limited today.</p>
+        <p style="font-size:13.5px;color:var(--ink);">When Copilot flags a <strong>content gap</strong> (no confident policy match), the issue is still logged and you'll be told to contact your Area Manager directly. These gaps are reviewed monthly to update the knowledge base â so your log still helps even if guidance is limited today.</p>
       </div>
     </div>
 
@@ -668,15 +668,15 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
       <div class="card">
         <div class="notice amber" style="margin-bottom:14px;"><strong>Louise Medley (EA to Group CEO)</strong> is copied as a secondary contact on all escalations across every category. Email: <a href="mailto:louise.medley@completechildcare.co.uk">louise.medley@completechildcare.co.uk</a></div>
         <table class="routing-table">
-          <tr><th>#</th><th>Category</th><th>Tier 2 — first escalation</th><th>Tier 3 — unresolved (Emma McIntyre)</th><th>Tier 4 — critical/ultimate (Alec Hodson)</th></tr>
-          <tr><td>01</td><td>Safeguarding — operational</td><td>Area Manager + Ellie Richards</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
+          <tr><th>#</th><th>Category</th><th>Tier 2 â first escalation</th><th>Tier 3 â unresolved (Emma McIntyre)</th><th>Tier 4 â critical/ultimate (Alec Hodson)</th></tr>
+          <tr><td>01</td><td>Safeguarding â operational</td><td>Area Manager + Ellie Richards</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
           <tr><td>02</td><td>Health &amp; safety</td><td>Area Manager + Ellie Richards</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
           <tr><td>03</td><td>Ratios &amp; cover</td><td>Area Manager</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
           <tr><td>04</td><td>Standards &amp; quality</td><td>Area Manager + Ellie Richards</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
           <tr><td>05</td><td>Premises &amp; maintenance</td><td>Area Manager</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson (Estates)</td></tr>
           <tr><td>06</td><td>Compliance documentation</td><td>Ellie Richards</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
           <tr><td>07</td><td>Data protection incident</td><td>Alec Hodson (DPO)</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
-          <tr><td>08</td><td>Complaint — compliance</td><td>Area Manager + Emma McIntyre</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
+          <tr><td>08</td><td>Complaint â compliance</td><td>Area Manager + Emma McIntyre</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
           <tr><td>09</td><td>Other</td><td>Area Manager</td><td>Emma McIntyre (CCO)</td><td>Alec Hodson</td></tr>
         </table>
       </div>
@@ -684,7 +684,7 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
         <p class="card-title">Zone assignment</p>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;font-size:13px;">
           <div>
-            <strong>BlueWater — Pav Bilkhu</strong>
+            <strong>BlueWater â Pav Bilkhu</strong>
             <ul style="margin:8px 0 0;padding-left:18px;line-height:1.8;">
               <li>Abacus Day Nursery</li><li>Bees Knees Day Nursery</li><li>Northumberland Day Nursery</li>
               <li>Smart Tots Day Nursery</li><li>Saltway Day Nursery</li><li>Cedars Day Nursery</li>
@@ -692,7 +692,7 @@ textarea.desc-box:focus{outline:2px solid var(--purple-mid);outline-offset:1px;b
             </ul>
           </div>
           <div>
-            <strong>Greenwood — GreenWood Area Manager</strong>
+            <strong>Greenwood â GreenWood Area Manager</strong>
             <ul style="margin:8px 0 0;padding-left:18px;line-height:1.8;">
               <li>Bramley Wood Day Nursery</li><li>Hazebrouck Day Nursery</li><li>Kingsclere Day Nursery</li>
               <li>Merrydale Day Nursery</li><li>Stepping Stones Day Nursery</li><li>Happitots Day Nursery</li>
@@ -757,7 +757,7 @@ const ISSUES_PATH = 'IssueCompanion/issues';
 const COMMENTS_PATH = 'IssueCompanion/comments';
 
 /* ================================================================
-   DATA — USERS
+   DATA â USERS
    ================================================================ */
 const NURSERY_LIST = [
   {name:"Abacus Day Nursery",nursery:"Abacus Day Nursery",zone:"BlueWater",isHR:false,email:"abacus@completechildcare.co.uk"},
@@ -785,14 +785,15 @@ const MGMT_LIST = [
   {name:"Emma McIntyre",nursery:"Head Office",title:"Chief Commercial Officer",isHR:true,canViewDashboard:true,zone:"all",email:"Emma.McIntyre@completechildcare.co.uk"},
   {name:"Alec Hodson",nursery:"Head Office",title:"Group Chief Executive",isHR:true,canViewDashboard:true,zone:"all",email:"alec.hodson@completechildcare.co.uk"},
   {name:"Louise Medley",nursery:"Head Office",title:"EA to Group CEO",isHR:true,canViewDashboard:true,zone:"all",email:"louise.medley@completechildcare.co.uk"},
+  {name:"John Dixon",nursery:"Head Office",title:"HR & ER Specialist",isHR:true,canViewDashboard:true,zone:"all",email:"john.dixon@completechildcare.co.uk"},
 ];
-// ─── SOURCE CITATION HELPER ──────────────────────────────────────────────────
+// âââ SOURCE CITATION HELPER ââââââââââââââââââââââââââââââââââââââââââââââââââ
 function sourcesPanel(sources) {
-  const icons = { ccg:'📄', acas:'⚖️', gov:'🏛️' };
+  const icons = { ccg:'ð', acas:'âï¸', gov:'ðï¸' };
   const colours = { ccg:'var(--purple-tint)', acas:'var(--amber-tint)', gov:'#EAF0FB' };
   const textCol = { ccg:'var(--purple-deep)', acas:'#7A5A1A', gov:'#1a3a6a' };
   let rows = sources.map(s => {
-    const ic2 = icons[s.type] || '🔗';
+    const ic2 = icons[s.type] || 'ð';
     const bg = colours[s.type] || '#f5f5f5';
     const tc = textCol[s.type] || '#333';
     return `<a href="${s.url}" target="_blank" rel="noopener"
@@ -803,7 +804,7 @@ function sourcesPanel(sources) {
              onmouseout="this.style.opacity='1'">
       <span>${ic2}</span>
       <span style="flex:1;">${s.label}</span>
-      <span style="font-size:10px;opacity:.6;">↗</span>
+      <span style="font-size:10px;opacity:.6;">â</span>
     </a>`;
   }).join('');
   return `<div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line);">
@@ -818,24 +819,24 @@ function sourcesPanel(sources) {
 const COPILOT_KB = {
   "01": {
     policy: "All visitors must be signed in and out using the visitor log. External contractors must produce ID and be accompanied by a member of staff at all times. Building perimeter security checks must be completed at the start and end of each session. Any unauthorised person on site must be treated as an immediate safeguarding concern.",
-    source: "CCG Safeguarding Policy — Visitor Access and Site Security, Section 3.1",
+    source: "CCG Safeguarding Policy â Visitor Access and Site Security, Section 3.1",
     steps: [
       "Secure the building perimeter immediately if there is an active security concern.",
-      "Do not confront an unauthorised person alone — contact a colleague and call 999 if necessary.",
+      "Do not confront an unauthorised person alone â contact a colleague and call 999 if necessary.",
       "Complete the visitor log and note any anomalies with times and descriptions.",
       "Review your CCTV footage if available and retain it.",
       "Notify your Area Manager and Ellie Richards (Compliance) of any breach today."
     ],
     criticalKeywords: ["child missing","intruder","unauthorised adult","lock-in","lock-out","police"],
     highKeywords: ["visitor unsigned","access breach","gate left open","door unsecured","contractor unaccompanied"],
-    sources: [{label:'CCG Employee Handbook — Safeguarding', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'Gov.uk: EYFS Statutory Framework', url:'https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2', type:'gov'}, {label:'Gov.uk: DBS checks', url:'https://www.gov.uk/dbs-check-applicant-criminal-record', type:'gov'}, {label:'Ofsted: Inspecting safeguarding in early years', url:'https://www.gov.uk/government/publications/inspecting-safeguarding-in-early-years-education-and-skills', type:'gov'}, {label:'NSPCC: Safer recruitment', url:'https://learning.nspcc.org.uk/safeguarding-child-protection/safer-recruitment', type:'gov'}, {label:'Lullaby Trust: Safer sleep advice', url:'https://www.lullabytrust.org.uk/safer-sleep-advice/', type:'gov'}, {label:'Lullaby Trust: Safer sleep for professionals', url:'https://www.lullabytrust.org.uk/professionals/', type:'gov'}, {label:'UKHSA: Notifiable diseases', url:'https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report', type:'gov'}]
+    sources: [{label:'CCG Employee Handbook â Safeguarding', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'Gov.uk: EYFS Statutory Framework', url:'https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2', type:'gov'}, {label:'Gov.uk: DBS checks', url:'https://www.gov.uk/dbs-check-applicant-criminal-record', type:'gov'}, {label:'Ofsted: Inspecting safeguarding in early years', url:'https://www.gov.uk/government/publications/inspecting-safeguarding-in-early-years-education-and-skills', type:'gov'}, {label:'NSPCC: Safer recruitment', url:'https://learning.nspcc.org.uk/safeguarding-child-protection/safer-recruitment', type:'gov'}, {label:'Lullaby Trust: Safer sleep advice', url:'https://www.lullabytrust.org.uk/safer-sleep-advice/', type:'gov'}, {label:'Lullaby Trust: Safer sleep for professionals', url:'https://www.lullabytrust.org.uk/professionals/', type:'gov'}, {label:'UKHSA: Notifiable diseases', url:'https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report', type:'gov'}]
   },
   "02": {
-    policy: "All accidents, near misses, and hazards must be recorded in the accident/incident log on the day they occur. Fire doors must be maintained in self-closing order at all times — any failure is an immediate hazard requiring interim control. RIDDOR-reportable incidents (specified injuries, over-7-day incapacitation, dangerous occurrences) must be reported to the HSE within the required timeframe.",
-    source: "CCG Health & Safety Policy — Accident Reporting and Fire Safety, Sections 2.1 and 4.2",
+    policy: "All accidents, near misses, and hazards must be recorded in the accident/incident log on the day they occur. Fire doors must be maintained in self-closing order at all times â any failure is an immediate hazard requiring interim control. RIDDOR-reportable incidents (specified injuries, over-7-day incapacitation, dangerous occurrences) must be reported to the HSE within the required timeframe.",
+    source: "CCG Health & Safety Policy â Accident Reporting and Fire Safety, Sections 2.1 and 4.2",
     steps: [
       "Ensure the immediate area is safe and any injured person receives appropriate first aid.",
-      "Record the incident in the accident/incident log with full details — time, location, people involved, witnesses.",
+      "Record the incident in the accident/incident log with full details â time, location, people involved, witnesses.",
       "Photograph any hazard or defect before it is made safe, for the record.",
       "Implement an interim control immediately (e.g. close the room, assign a staff member to monitor).",
       "Assess whether this is RIDDOR-reportable and notify Alec Hodson if in any doubt."
@@ -845,18 +846,18 @@ const COPILOT_KB = {
     sources: [{label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'CCG Employee Handbook', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'Gov.uk: EYFS Statutory Framework', url:'https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2', type:'gov'}, {label:'Gov.uk: Report an accident (RIDDOR)', url:'https://www.gov.uk/report-an-accident-at-work', type:'gov'}, {label:'Lullaby Trust: Safer sleep advice', url:'https://www.lullabytrust.org.uk/safer-sleep-advice/', type:'gov'}, {label:'Lullaby Trust: Safer sleep for professionals', url:'https://www.lullabytrust.org.uk/professionals/', type:'gov'}, {label:'Ofsted: Inspecting safeguarding in early years', url:'https://www.gov.uk/government/publications/inspecting-safeguarding-in-early-years-education-and-skills', type:'gov'}, {label:'HSE: RIDDOR', url:'https://www.hse.gov.uk/riddor/', type:'gov'}, {label:'HSE: First aid at work', url:'https://www.hse.gov.uk/firstaid/', type:'gov'}, {label:'HSE: Gas safety', url:'https://www.hse.gov.uk/gas/', type:'gov'}, {label:'National Gas Emergency (0800 111 999)', url:'https://www.nationalgas.com/safety-and-emergencies/', type:'gov'}, {label:'HSE: Electrical safety', url:'https://www.hse.gov.uk/electricity/', type:'gov'}, {label:'HSE: Slips and trips', url:'https://www.hse.gov.uk/slips/', type:'gov'}, {label:'HSE: Food safety', url:'https://www.hse.gov.uk/food/', type:'gov'}, {label:'NHS: Food poisoning', url:'https://www.nhs.uk/conditions/food-poisoning/', type:'gov'}, {label:'NHS: Norovirus', url:'https://www.nhs.uk/conditions/norovirus/', type:'gov'}, {label:'Met Office: Live weather warnings', url:'https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings', type:'gov'}, {label:'Gov.uk: Check flood risk', url:'https://www.gov.uk/check-flood-risk', type:'gov'}, {label:'UKHSA: Cold weather plan', url:'https://www.gov.uk/government/publications/cold-weather-plan-for-england', type:'gov'}, {label:'WHO: Health emergencies', url:'https://www.who.int/emergencies/en/', type:'gov'}]
   },
   "03": {
-    policy: "Minimum staffing ratios must be maintained at all times: 1:3 for children under 2, 1:5 for 2-year-olds, 1:8 for 3–5 year-olds. A breach of ratio is a regulatory non-compliance and must be corrected immediately. Emergency cover procedures must be activated if a ratio breach cannot be resolved within 15 minutes.",
-    source: "CCG Staffing Ratio Policy and EYFS Statutory Framework (2024), Section 3.29–3.38",
+    policy: "Minimum staffing ratios must be maintained at all times: 1:3 for children under 2, 1:5 for 2-year-olds, 1:8 for 3â5 year-olds. A breach of ratio is a regulatory non-compliance and must be corrected immediately. Emergency cover procedures must be activated if a ratio breach cannot be resolved within 15 minutes.",
+    source: "CCG Staffing Ratio Policy and EYFS Statutory Framework (2024), Section 3.29â3.38",
     steps: [
       "Identify which room(s) are affected and the current ratio in each.",
       "Immediately move available qualified staff to cover the affected room.",
-      "Contact your Area Manager now — do not wait to see if it resolves itself.",
+      "Contact your Area Manager now â do not wait to see if it resolves itself.",
       "Do not accept children into a room that is below ratio until cover is in place.",
       "Document the breach, the time it occurred, the duration, and how it was resolved."
     ],
     criticalKeywords: ["ratio breach","below ratio","uncovered room","no qualified staff","no first aider","room closed","children unsupervised"],
     highKeywords: ["short staffed","cover needed","ratio at risk","no spare cover","agency needed"],
-    sources: [{label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'CCG Employee Handbook', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'Gov.uk: EYFS Statutory Framework — Ratios', url:'https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2', type:'gov'}]
+    sources: [{label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'CCG Employee Handbook', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'Gov.uk: EYFS Statutory Framework â Ratios', url:'https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2', type:'gov'}]
   },
   "04": {
     policy: "Settings must deliver the EYFS Statutory Framework at all times. Observed practice that falls below the expected standard must be addressed promptly through coaching, supervision, and where necessary formal performance management. Self-evaluation should be ongoing and documented. Any concern that a setting's practice poses a risk to children's welfare must be escalated to the Area Manager immediately.",
@@ -873,18 +874,18 @@ const COPILOT_KB = {
     sources: [{label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'CCG Employee Handbook', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'Gov.uk: EYFS Statutory Framework', url:'https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2', type:'gov'}, {label:'ACAS: Performance management', url:'https://www.acas.org.uk/performance-management', type:'acas'}, {label:'Ofsted: Inspecting safeguarding in early years', url:'https://www.gov.uk/government/publications/inspecting-safeguarding-in-early-years-education-and-skills', type:'gov'}]
   },
   "05": {
-    policy: "All premises defects must be logged in MaintainX (https://app.getmaintainx.com/workorders/) on the day they are identified — this is the primary maintenance management system. Any defect that creates an immediate risk (structural, electrical, water ingress, heating failure in winter) must be treated as urgent and reported to Simon Hasler (Maintenance) and your Area Manager the same day. Critical or emergency issues should also be escalated to Alec Hodson. Contractors must be managed in line with the Contractor Management Policy — ID checked, induction completed, work supervised.",
+    policy: "All premises defects must be logged in MaintainX (https://app.getmaintainx.com/workorders/) on the day they are identified â this is the primary maintenance management system. Any defect that creates an immediate risk (structural, electrical, water ingress, heating failure in winter) must be treated as urgent and reported to Simon Hasler (Maintenance) and your Area Manager the same day. Critical or emergency issues should also be escalated to Alec Hodson. Contractors must be managed in line with the Contractor Management Policy â ID checked, induction completed, work supervised.",
     source: "CCG Premises and Maintenance Procedure, Section 2.1",
     steps: [
-      "Log the defect in MaintainX immediately — go to https://app.getmaintainx.com/workorders/ and create a new work order with a photograph if possible.",
-      "Assess whether the defect creates an immediate risk — if yes, close the affected area immediately and do not allow children or staff in.",
-      "Contact Simon Hasler (Maintenance) and your Area Manager — they will coordinate the response.",
+      "Log the defect in MaintainX immediately â go to https://app.getmaintainx.com/workorders/ and create a new work order with a photograph if possible.",
+      "Assess whether the defect creates an immediate risk â if yes, close the affected area immediately and do not allow children or staff in.",
+      "Contact Simon Hasler (Maintenance) and your Area Manager â they will coordinate the response.",
       "For critical or emergency issues (gas, structural, flood, electrical) also notify Alec Hodson directly.",
       "Contact your maintenance contractor for an urgent callout if the risk is immediate and cannot wait."
     ],
     criticalKeywords: ["structural damage","ceiling collapse","gas leak","flood","electrical fault","heating failure","boiler","no hot water in winter","fire door"],
     highKeywords: ["broken equipment","leak","damp","mould","pest","door not locking","window broken","playground hazard"],
-    sources: [{label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'CCG Employee Handbook', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'Gov.uk: EYFS Statutory Framework — Premises', url:'https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2', type:'gov'}, {label:'HSE: Gas safety', url:'https://www.hse.gov.uk/gas/', type:'gov'}, {label:'HSE: Gas domestic emergencies', url:'https://www.hse.gov.uk/gas/domestic/', type:'gov'}, {label:'National Gas Emergency (0800 111 999)', url:'https://www.nationalgas.com/safety-and-emergencies/', type:'gov'}, {label:'HSE: Electrical safety', url:'https://www.hse.gov.uk/electricity/', type:'gov'}, {label:'HSE: Legionella and water safety', url:'https://www.hse.gov.uk/legionnaires/', type:'gov'}, {label:'HSE: Asbestos', url:'https://www.hse.gov.uk/asbestos/', type:'gov'}, {label:'Met Office: Live weather warnings', url:'https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings', type:'gov'}, {label:'Gov.uk: Check flood risk', url:'https://www.gov.uk/check-flood-risk', type:'gov'}, {label:'Gov.uk: Sign up for flood warnings', url:'https://www.gov.uk/sign-up-for-flood-warnings', type:'gov'}]
+    sources: [{label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'CCG Employee Handbook', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'Gov.uk: EYFS Statutory Framework â Premises', url:'https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2', type:'gov'}, {label:'HSE: Gas safety', url:'https://www.hse.gov.uk/gas/', type:'gov'}, {label:'HSE: Gas domestic emergencies', url:'https://www.hse.gov.uk/gas/domestic/', type:'gov'}, {label:'National Gas Emergency (0800 111 999)', url:'https://www.nationalgas.com/safety-and-emergencies/', type:'gov'}, {label:'HSE: Electrical safety', url:'https://www.hse.gov.uk/electricity/', type:'gov'}, {label:'HSE: Legionella and water safety', url:'https://www.hse.gov.uk/legionnaires/', type:'gov'}, {label:'HSE: Asbestos', url:'https://www.hse.gov.uk/asbestos/', type:'gov'}, {label:'Met Office: Live weather warnings', url:'https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings', type:'gov'}, {label:'Gov.uk: Check flood risk', url:'https://www.gov.uk/check-flood-risk', type:'gov'}, {label:'Gov.uk: Sign up for flood warnings', url:'https://www.gov.uk/sign-up-for-flood-warnings', type:'gov'}]
   },
   "06": {
     policy: "All staff must have a valid enhanced DBS check on the Disclosure and Barring Service Update Service before starting work with children. DBS certificates must be reviewed annually. Paediatric First Aid qualifications must be renewed every 3 years. Any lapse in a required certification must be flagged to the HR team and the staff member must not work unsupervised with children until the certification is renewed.",
@@ -898,29 +899,29 @@ const COPILOT_KB = {
     ],
     criticalKeywords: ["no DBS","DBS expired","DBS lapsed","working without DBS","no first aider","PFA expired","safeguarding training lapsed"],
     highKeywords: ["DBS overdue","certificate expiring","renewal needed","compliance gap","training lapsed"],
-    sources: [{label:'CCG Employee Handbook — DBS & Certification', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'Gov.uk: DBS checks', url:'https://www.gov.uk/dbs-check-applicant-criminal-record', type:'gov'}, {label:'Gov.uk: Right to work checks', url:'https://www.gov.uk/check-job-applicant-right-to-work', type:'gov'}, {label:'NSPCC: Safer recruitment', url:'https://learning.nspcc.org.uk/safeguarding-child-protection/safer-recruitment', type:'gov'}, {label:'Ofsted: Safeguarding policy', url:'https://www.gov.uk/government/publications/ofsted-safeguarding-policy', type:'gov'}, {label:'Gov.uk: Disqualification under Childcare Act 2006', url:'https://www.gov.uk/government/publications/disqualification-under-the-childcare-act-2006/disqualification-under-the-childcare-act-2006', type:'gov'}]
+    sources: [{label:'CCG Employee Handbook â DBS & Certification', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'CCG H&S Handbook 2026', url:'https://completechildcare.sharepoint.com/sites/TheKnowledgeBase/Shared%20Documents/Handbook%20H%26S%202026.pdf', type:'ccg'}, {label:'Gov.uk: DBS checks', url:'https://www.gov.uk/dbs-check-applicant-criminal-record', type:'gov'}, {label:'Gov.uk: Right to work checks', url:'https://www.gov.uk/check-job-applicant-right-to-work', type:'gov'}, {label:'NSPCC: Safer recruitment', url:'https://learning.nspcc.org.uk/safeguarding-child-protection/safer-recruitment', type:'gov'}, {label:'Ofsted: Safeguarding policy', url:'https://www.gov.uk/government/publications/ofsted-safeguarding-policy', type:'gov'}, {label:'Gov.uk: Disqualification under Childcare Act 2006', url:'https://www.gov.uk/government/publications/disqualification-under-the-childcare-act-2006/disqualification-under-the-childcare-act-2006', type:'gov'}]
   },
   "07": {
-    policy: "Any personal data incident — including lost devices, misdirected emails containing personal data, or unauthorised access to records — must be reported to the Data Protection Officer (Alec Hodson) within 24 hours of discovery. The DPO will assess whether the incident must be reported to the ICO within 72 hours of the organisation becoming aware. Do not attempt to recover a lost device yourself — contact IT support immediately.",
-    source: "CCG Data Protection Policy — Breach Notification Procedure, Section 5",
+    policy: "Any personal data incident â including lost devices, misdirected emails containing personal data, or unauthorised access to records â must be reported to the Data Protection Officer (Alec Hodson) within 24 hours of discovery. The DPO will assess whether the incident must be reported to the ICO within 72 hours of the organisation becoming aware. Do not attempt to recover a lost device yourself â contact IT support immediately.",
+    source: "CCG Data Protection Policy â Breach Notification Procedure, Section 5",
     steps: [
-      "Stop any ongoing breach immediately — if a device is lost, report to IT to enable remote wipe.",
-      "Do not attempt to contact the unintended recipient of a misdirected email yourself — this can make things worse.",
-      "Notify Alec Hodson (DPO) immediately — do not wait until the end of the day.",
+      "Stop any ongoing breach immediately â if a device is lost, report to IT to enable remote wipe.",
+      "Do not attempt to contact the unintended recipient of a misdirected email yourself â this can make things worse.",
+      "Notify Alec Hodson (DPO) immediately â do not wait until the end of the day.",
       "Write down everything you know: what data was involved, how many people affected, when it happened.",
       "Alec Hodson will assess whether ICO notification is required within 72 hours."
     ],
     criticalKeywords: ["data breach","personal data shared","lost device","misdirected email","ICO","unauthorised access","data lost","GDPR breach"],
     highKeywords: ["email sent wrong","device missing","access issue","file shared incorrectly","data concern"],
-    sources: [{label:'CCG Employee Handbook — Data Protection', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'Gov.uk: Data Protection Act 2018', url:'https://www.legislation.gov.uk/ukpga/2018/12/contents', type:'gov'}, {label:'ICO: Report a breach', url:'https://ico.org.uk/for-organisations/report-a-breach/', type:'gov'}]
+    sources: [{label:'CCG Employee Handbook â Data Protection', url:'https://completechildcare.sharepoint.com/sites/HRFiling/_layouts/15/Doc.aspx?sourcedoc=%7BEB8FAA88-B5C0-401F-9235-C230195A9139%7D&file=Employment%20Law%20Employee%20Handbook%20PDF%20Jan26.pdf&action=default&mobileredirect=true', type:'ccg'}, {label:'Gov.uk: Data Protection Act 2018', url:'https://www.legislation.gov.uk/ukpga/2018/12/contents', type:'gov'}, {label:'ICO: Report a breach', url:'https://ico.org.uk/for-organisations/report-a-breach/', type:'gov'}]
   },
   "08": {
     policy: "All complaints with a compliance dimension must be logged in the complaints register on the day they are received. The manager must acknowledge the complaint in writing within 2 working days. If the complaint relates to child welfare, safeguarding, or a potential Ofsted-notifiable event, it must be escalated to the Area Manager and Emma McIntyre (CCO) immediately. Parents have the right to escalate unresolved complaints directly to Ofsted.",
     source: "CCG Complaints Policy and Ofsted Notification Triggers Guidance",
     steps: [
-      "Log the complaint in the complaints register with full details — date, parent name, nature of complaint.",
+      "Log the complaint in the complaints register with full details â date, parent name, nature of complaint.",
       "Acknowledge receipt to the parent in writing within 2 working days.",
-      "Assess whether the complaint relates to child welfare or a potential Ofsted-notifiable event — if yes, escalate now.",
+      "Assess whether the complaint relates to child welfare or a potential Ofsted-notifiable event â if yes, escalate now.",
       "Notify your Area Manager and Emma McIntyre (CCO) if the complaint is serious or complex.",
       "Do not make any admission of liability or offer of compensation without approval from senior management."
     ],
@@ -958,47 +959,47 @@ const ROUTING = {
 const ZONE_AM = {BlueWater:"Pav Bilkhu",Greenwood:"GreenWood Area Manager"};
 
 const SEARCH_KB = [
-  // ── 01 SAFEGUARDING ───────────────────────────────────────────────────────
+  // ââ 01 SAFEGUARDING âââââââââââââââââââââââââââââââââââââââââââââââââââââââ
   {keywords:['safeguard','safeguarding','child','missing','intruder','visitor','access','gate','perimeter','lock','locked','security','lado','allegation','abuse','disclosure','concern','protect','dsl','designated'],
-   cat:'01',title:'Safeguarding — operational',
+   cat:'01',title:'Safeguarding â operational',
    tip:'Any safeguarding concern must go to your Designated Safeguarding Lead (DSL) immediately. Do not investigate yourself.',
    step:'Secure the area. Contact your DSL now. Do not speak to the subject of any allegation before the LADO is informed.'},
-  // ── 02 HEALTH & SAFETY ────────────────────────────────────────────────────
+  // ââ 02 HEALTH & SAFETY ââââââââââââââââââââââââââââââââââââââââââââââââââââ
   {keywords:['fire','alarm','door','evacuation','accident','injury','injured','hurt','hospital','ambulance','riddor','near miss','hazard','risk','slip','trip','fall','food','allergy','anaphylaxis','medication','epipen','gas','leak','flood','water','electrical','boiler','heating','pest','vermin','rat','mouse','first aid','first aider','burn','scald','choking','head','blood'],
    cat:'02',title:'Health & safety',
    tip:'All accidents, near misses and hazards must be recorded in the accident/incident log on the day they occur.',
    step:'Ensure the immediate area is safe and any injured person receives first aid. Photograph any hazard before making it safe.'},
-  // ── 03 RATIOS & COVER ─────────────────────────────────────────────────────
+  // ââ 03 RATIOS & COVER âââââââââââââââââââââââââââââââââââââââââââââââââââââ
   {keywords:['ratio','ratios','cover','staff','staffing','short','short-staffed','understaffed','room','qualified','level 3','level3','1:3','1:4','1:5','1:8','agency','bank','absent','off sick','no cover','uncovered','children','supervision','unsupervised'],
    cat:'03',title:'Ratios & cover',
    tip:'Minimum staffing ratios must be maintained at all times. A breach is a regulatory non-compliance and must be corrected immediately.',
-   step:'Identify affected rooms. Move available qualified staff immediately. Contact your Area Manager now — do not wait.'},
-  // ── 04 STANDARDS & QUALITY ────────────────────────────────────────────────
+   step:'Identify affected rooms. Move available qualified staff immediately. Contact your Area Manager now â do not wait.'},
+  // ââ 04 STANDARDS & QUALITY ââââââââââââââââââââââââââââââââââââââââââââââââ
   {keywords:['standard','quality','eyfs','practice','observation','observed','ofsted','inspection','learning','development','curriculum','behaviour','conduct','practitioner','poor practice','concern','non-compliance','self-evaluation','improvement','cpd','training','supervision'],
    cat:'04',title:'Standards & quality',
    tip:'Observed practice that falls below the expected standard must be addressed promptly through coaching and supervision.',
    step:'Document the specific concern with dates, times and what was observed. Speak to the staff member supportively and note the conversation.'},
-  // ── 05 PREMISES & MAINTENANCE ─────────────────────────────────────────────
+  // ââ 05 PREMISES & MAINTENANCE âââââââââââââââââââââââââââââââââââââââââââââ
   {keywords:['premises','maintenance','building','repair','broken','damage','damaged','defect','leak','roof','ceiling','wall','window','door','lock','playground','equipment','fence','gate','contractor','boiler','heating','hot water','cold water','damp','mould','mold','pest','structural','electrical','wiring','plumbing','toilet','bathroom','kitchen'],
    cat:'05',title:'Premises & maintenance',
    tip:'All premises defects must be reported to the maintenance log on the day they are identified.',
-   step:'Log the defect with a photograph. Assess immediate risk — if unsafe, close the affected area. Contact your Area Manager if it cannot be made safe today.'},
-  // ── 06 COMPLIANCE DOCUMENTATION ───────────────────────────────────────────
+   step:'Log the defect with a photograph. Assess immediate risk â if unsafe, close the affected area. Contact your Area Manager if it cannot be made safe today.'},
+  // ââ 06 COMPLIANCE DOCUMENTATION âââââââââââââââââââââââââââââââââââââââââââ
   {keywords:['dbs','disclosure','barring','check','certificate','expired','expiry','lapsed','overdue','renewal','qualification','level 2','level 3','paediatric','first aid','pfa','safeguarding training','right to work','document','compliance','register','record','missing','incomplete','induction'],
    cat:'06',title:'Compliance documentation',
    tip:'Staff with an expired DBS or lapsed certification must not work unsupervised with children until renewed.',
    step:'Identify the staff member and lapsed certification. Arrange supervised-only working immediately. Contact Ellie Richards (Compliance) today to initiate renewal.'},
-  // ── 07 DATA PROTECTION ────────────────────────────────────────────────────
+  // ââ 07 DATA PROTECTION ââââââââââââââââââââââââââââââââââââââââââââââââââââ
   {keywords:['data','gdpr','personal','information','email','sent wrong','misdirected','lost','device','phone','laptop','tablet','usb','breach','access','unauthorised','shared','file','document','record','ico','dpo','privacy','confidential','confidentiality'],
    cat:'07',title:'Data protection incident',
    tip:'Any personal data incident must be reported to the DPO (Alec Hodson) within 24 hours. The ICO may need to be informed within 72 hours.',
-   step:'Stop any ongoing breach immediately. Do not contact the unintended recipient. Notify Alec Hodson (DPO) now — do not wait until end of day.'},
-  // ── 08 COMPLAINT — COMPLIANCE ─────────────────────────────────────────────
+   step:'Stop any ongoing breach immediately. Do not contact the unintended recipient. Notify Alec Hodson (DPO) now â do not wait until end of day.'},
+  // ââ 08 COMPLAINT â COMPLIANCE âââââââââââââââââââââââââââââââââââââââââââââ
   {keywords:['complaint','complain','parent','family','unhappy','upset','formal','written','ofsted','regulatory','welfare','safeguarding complaint','legal','solicitor','media','press','social media','allegation','compensation','liability'],
-   cat:'08',title:'Complaint — compliance',
+   cat:'08',title:'Complaint â compliance',
    tip:'All complaints with a compliance dimension must be logged in the complaints register on the day they are received.',
    step:'Log the complaint with full details. Acknowledge receipt in writing within 2 working days. Notify your Area Manager and Emma McIntyre (CCO) if it is serious or complex.'},
-  // ── 09 OTHER ──────────────────────────────────────────────────────────────
+  // ââ 09 OTHER ââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ
   {keywords:['other','general','unsure','not sure','help','urgent','serious','significant','issue','problem','concern','incident'],
    cat:'09',title:'Other',
    tip:'If your issue does not fit any category, log it here and your Area Manager will review and route it correctly.',
@@ -1006,9 +1007,9 @@ const SEARCH_KB = [
 ];
 
 const CAT_NAMES = {
-  '01':'Safeguarding — operational','02':'Health & safety','03':'Ratios & cover',
+  '01':'Safeguarding â operational','02':'Health & safety','03':'Ratios & cover',
   '04':'Standards & quality','05':'Premises & maintenance','06':'Compliance documentation',
-  '07':'Data protection incident','08':'Complaint — compliance','09':'Other'
+  '07':'Data protection incident','08':'Complaint â compliance','09':'Other'
 };
 
 function scoreSearch(v, entry){
@@ -1037,9 +1038,9 @@ function handleSearch(val){
   el.style.display = 'block';
 
   if(scored.length === 0){
-    // No match — show all categories as pills so user can still pick quickly
+    // No match â show all categories as pills so user can still pick quickly
     el.innerHTML = `<div class="sr-no-match">
-      <p>No exact match found for <strong>"${val.trim()}"</strong> — select the most relevant category below, or describe your issue in more detail.</p>
+      <p>No exact match found for <strong>"${val.trim()}"</strong> â select the most relevant category below, or describe your issue in more detail.</p>
       <div class="sr-cats">${SEARCH_KB.slice(0,8).map(e=>`
         <div class="sr-cat-pill" onclick="applySearchHint('${e.cat}')">${e.title}</div>`).join('')}
       </div>
@@ -1052,7 +1053,7 @@ function handleSearch(val){
   el.innerHTML = top.map((m,i)=>`
     <div class="sr-card${i===0?' sr-best':''}" onclick="applySearchHint('${m.cat}')">
       <div class="sr-header">
-        <span class="sr-cat-badge badge-0${m.cat.slice(-1)}">${m.cat} — ${CAT_NAMES[m.cat]}</span>
+        <span class="sr-cat-badge badge-0${m.cat.slice(-1)}">${m.cat} â ${CAT_NAMES[m.cat]}</span>
         ${i===0?'<span style="font-size:11px;font-weight:700;color:var(--amber);margin-left:auto;">Best match</span>':''}
       </div>
       <div class="sr-tip">${m.tip}</div>
@@ -1075,7 +1076,7 @@ function applySearchHint(catId){
 // not just whether the Teams SDK script happens to be loaded (it always is, even in a plain browser tab).
 function isInTeamsFrame(){
   try { return window.parent !== window || window.self !== window.top; }
-  catch(e){ return true; } // cross-origin access throws when framed — treat as framed
+  catch(e){ return true; } // cross-origin access throws when framed â treat as framed
 }
 // Teams SDK's app.initialize() can hang indefinitely if there is no real Teams host to answer the
 // handshake (e.g. the app was opened directly in a browser tab). Always race it against a timeout
@@ -1087,7 +1088,7 @@ function teamsInitializeWithTimeout(ms){
     new Promise(function(_, reject){ setTimeout(function(){ reject(new Error('Teams initialize timed out')); }, ms); })
   ]);
 }
-// Initialise MSAL — localStorage-backed, Teams-aware
+// Initialise MSAL â localStorage-backed, Teams-aware
 var msalInstance = null;
 (function tryInitMSAL(){
   if(typeof msal === 'undefined' || !msal.PublicClientApplication){
@@ -1099,7 +1100,7 @@ var msalInstance = null;
     msalInstance.initialize().then(async function(){
       // Handle any pending post-redirect token. This must run once at startup before any other
       // MSAL calls. The full silent/SSO sign-in attempt (cached account, browser SSO, Teams SSO)
-      // runs once in the main startup sequence further down the page — it is deliberately NOT
+      // runs once in the main startup sequence further down the page â it is deliberately NOT
       // duplicated here, to avoid two competing silent/iframe requests racing each other, and to
       // avoid ever calling loginRedirect() from inside a Teams tab iframe (Azure AD blocks being
       // framed, which can leave the Teams tab stuck mid-navigation instead of signing in).
@@ -1155,10 +1156,10 @@ async function getGraphToken(){
     } catch(e){ console.warn('[TOKEN] ssoSilent failed:', e.message); }
   }
 
-  // 3. Popup fallback (may be blocked in Teams — user must allow)
+  // 3. Popup fallback (may be blocked in Teams â user must allow)
   try {
     const resp = await msalLoginWithTeamsFallback(GRAPH_SCOPES, loginHint);
-    if(!resp) return; // redirect flow — page is navigating
+    if(!resp) return; // redirect flow â page is navigating
     graphToken = resp.accessToken;
     tokenExpiry = resp.expiresOn ? resp.expiresOn.getTime() : Date.now()+3600000;
     console.log('[TOKEN] Got token via popup');
@@ -1319,7 +1320,7 @@ function issueEmailBody(issue, extraMsg){
     <img src="https://www.completechildcare.co.uk/img/logo.png" style="height:36px;" alt="Complete Childcare Group"/>
   </div>
   <div style="background:#F5EFE2;padding:24px;border-radius:0 0 8px 8px;border:1px solid #D8CDB5;">
-    <h2 style="color:#2A1450;margin:0 0 12px;">${issue.catName} — ${issue.nursery}</h2>
+    <h2 style="color:#2A1450;margin:0 0 12px;">${issue.catName} â ${issue.nursery}</h2>
     <p style="margin:0 0 8px;"><strong>Reference:</strong> ${issue.id}</p>
     <p style="margin:0 0 8px;"><strong>Severity:</strong> ${LEVEL_LABEL[issue.governingRating]||issue.governingRating}</p>
     <p style="margin:0 0 8px;"><strong>Status:</strong> ${issue.status.charAt(0).toUpperCase()+issue.status.slice(1)}</p>
@@ -1327,7 +1328,7 @@ function issueEmailBody(issue, extraMsg){
     ${extraMsg ? '<div style="background:#EDE8F5;border-left:3px solid #5a2f85;padding:12px 16px;border-radius:0 6px 6px 0;margin-bottom:16px;">' + extraMsg + '</div>' : ''}
     <p style="margin:0 0 16px;"><strong>Original description:</strong><br/>${(issue.desc||'').replace(/\n/g,'<br/>')}</p>
     <a href="${url}" style="display:inline-block;background:#3B1F6A;color:#fff;padding:11px 22px;border-radius:8px;text-decoration:none;font-weight:600;">View This Issue</a>
-    <p style="margin:16px 0 0;font-size:11px;color:#888;">This is an automated notification from the CCG Issue Companion. Please do not reply to this email — use the Issue Companion to respond.</p>
+    <p style="margin:16px 0 0;font-size:11px;color:#888;">This is an automated notification from the CCG Issue Companion. Please do not reply to this email â use the Issue Companion to respond.</p>
   </div>
 </div>`;
 }
@@ -1412,12 +1413,12 @@ function matchUserByDisplayName(name){
 function populateIdentitySelect(){
   const sel=document.getElementById('idSelect');
   if(!sel) return;
-  sel.innerHTML='<option value="">— Select your nursery or name —</option>';
+  sel.innerHTML='<option value="">â Select your nursery or name â</option>';
   const ng=document.createElement('optgroup'); ng.label='Nurseries';
   NURSERY_LIST.forEach((u,i)=>{const o=document.createElement('option');o.value='n:'+i;o.textContent=u.nursery;ng.appendChild(o);});
   sel.appendChild(ng);
   const mg=document.createElement('optgroup'); mg.label='Management & Head Office';
-  MGMT_LIST.forEach((u,i)=>{const o=document.createElement('option');o.value='m:'+i;o.textContent=u.name+' — '+u.title;mg.appendChild(o);});
+  MGMT_LIST.forEach((u,i)=>{const o=document.createElement('option');o.value='m:'+i;o.textContent=u.name+' â '+u.title;mg.appendChild(o);});
   sel.appendChild(mg);
 }
 
@@ -1441,7 +1442,7 @@ function clearIdentity(){
 function applySession(){
   if(!SESSION) return;
   document.getElementById('sessionUserName').textContent = SESSION.name||SESSION.nursery;
-  document.getElementById('sessionNursery').textContent = SESSION.isHR ? (SESSION.title+' — '+SESSION.nursery) : SESSION.nursery;
+  document.getElementById('sessionNursery').textContent = SESSION.isHR ? (SESSION.title+' â '+SESSION.nursery) : SESSION.nursery;
   if(SESSION.canViewDashboard){
     document.getElementById('mgmtNavSection').style.display='block';
     document.getElementById('mgmtNavlist').style.display='flex';
@@ -1451,7 +1452,7 @@ function applySession(){
     document.getElementById('mgmtNavlist').style.display='none';
     document.getElementById('summaryReportBtn').style.display='none';
   }
-  // Show Connect M365 button — auto-hide after 4s if MSAL already has a token
+  // Show Connect M365 button â auto-hide after 4s if MSAL already has a token
   var _m365btn = document.getElementById('connectM365Btn');
   if(_m365btn){
     _m365btn.style.display = 'block';
@@ -1474,7 +1475,7 @@ async function resolveIdentityFromGraph(){
       document.getElementById('identityModal').classList.remove('active');
       applySession();
     } else {
-      // Graph auth worked but user not in our list — show manual picker
+      // Graph auth worked but user not in our list â show manual picker
       document.getElementById('identityModal').classList.add('active');
       populateIdentitySelect();
     }
@@ -1492,7 +1493,7 @@ function selectCat(tile){
   tile.classList.add('selected');
   selectedCat=tile.getAttribute('data-cat');
   const name=tile.getAttribute('data-name');
-  document.getElementById('logCardTitle').textContent='Log an issue — '+name;
+  document.getElementById('logCardTitle').textContent='Log an issue â '+name;
   document.getElementById('logCardSub').textContent="Describe what's happening below, then rate how urgent it feels.";
   document.getElementById('copilotPanel').classList.remove('show');
   document.getElementById('confirmScreen').classList.remove('show');
@@ -1546,7 +1547,7 @@ function showCopilotResponse(desc){
   const kb=COPILOT_KB[selectedCat]||COPILOT_KB['09'];
   const catTile=document.querySelector('.cat-tile.selected');
   const catName=catTile?catTile.getAttribute('data-name'):'this category';
-  document.getElementById('copilotBadgeText').textContent='COPILOT ASSESSMENT — cross-checked against '+catName+' policy';
+  document.getElementById('copilotBadgeText').textContent='COPILOT ASSESSMENT â cross-checked against '+catName+' policy';
   document.getElementById('policyText').textContent=kb.policy;
   document.getElementById('policySource').textContent='Source: '+kb.source;
   const ol=document.getElementById('stepsList');
@@ -1569,9 +1570,9 @@ function showCopilotResponse(desc){
   const routing=ROUTING[selectedCat]||ROUTING['09'];
   let ratingText='';
   if(governingLevel==='critical') ratingText='This issue is rated <strong>Critical</strong>. Email and Teams alert to '+routing.tier4+' (ultimate escalation) and '+routing.tier3+' (CCO). For unresolved compliance, safeguarding or litigation issues, '+routing.tier4+' is the final authority.';
-  else if(governingLevel==='high') ratingText='This issue is rated <strong>High</strong>. Escalation routes first to '+routing.tier2+' (24–48 hour response target). If unresolved, escalates to '+routing.tier3+'.';
+  else if(governingLevel==='high') ratingText='This issue is rated <strong>High</strong>. Escalation routes first to '+routing.tier2+' (24â48 hour response target). If unresolved, escalates to '+routing.tier3+'.';
   else if(governingLevel==='medium') ratingText='This issue is rated <strong>Medium</strong>. If you escalate, it routes to '+routing.tier2+' (3 working day response target). If unresolved, escalates to '+routing.tier3+'.';
-  else ratingText='This issue is rated <strong>Low</strong>. No escalation required — log it, take the first steps, and monitor.';
+  else ratingText='This issue is rated <strong>Low</strong>. No escalation required â log it, take the first steps, and monitor.';
   document.getElementById('copilotRatingText').innerHTML=ratingText;
   const governingLabel=LEVEL_LABEL[governingLevel];
   document.getElementById('escalateBtn').textContent='Escalate as '+governingLabel;
@@ -1591,7 +1592,7 @@ async function markActioned(){
     await notifyOnSubmit(issue);
     showConfirmation('actioned',issue);
   } catch(e){
-    showToast('Save failed — please try again.');
+    showToast('Save failed â please try again.');
   } finally { hideLoading(); }
 }
 
@@ -1606,7 +1607,7 @@ async function escalateIssue(){
     await notifyOnSubmit(issue);
     showConfirmation('escalated',issue);
   } catch(e){
-    showToast('Save failed — please try again.');
+    showToast('Save failed â please try again.');
   } finally { hideLoading(); }
 }
 
@@ -1680,7 +1681,7 @@ async function notifyOnSubmit(issue){
   // Add compliance lead for relevant categories
   if(['01','02','04','06'].includes(issue.cat)) recipients.push('Ellie.Richards@completechildcare.co.uk');
   const unique=[...new Set(recipients)];
-  const subject=`[Issue Companion] ${LEVEL_LABEL[level]} issue logged — ${issue.catName} — ${issue.nursery} [${issue.id}]`;
+  const subject=`[Issue Companion] ${LEVEL_LABEL[level]} issue logged â ${issue.catName} â ${issue.nursery} [${issue.id}]`;
   const extra=`<strong>A new ${LEVEL_LABEL[level]} issue has been logged.</strong> Please review and respond in the Issue Companion.`;
   await sendEmail(unique, subject, issueEmailBody(issue, extra));
 }
@@ -1694,27 +1695,27 @@ function showConfirmation(type, issue){
   const routing=ROUTING[selectedCat]||ROUTING['09'];
   const governingLevel=copilotAssessedLevel||selectedUrgency;
   if(type==='actioned'){
-    document.getElementById('confirmIcon').textContent='✓';
+    document.getElementById('confirmIcon').textContent='â';
     document.getElementById('confirmTitle').textContent='Issue logged and actioned';
     document.getElementById('confirmMsg').textContent='Your interim steps have been noted. This issue is saved and visible to your management team. You can add a resolution note from My Issues at any time.';
     document.getElementById('notifiedList').innerHTML='<li>Saved to the shared issue log</li><li>Your Area Manager has been notified by email</li>';
   } else {
     const label=LEVEL_LABEL[governingLevel];
-    document.getElementById('confirmIcon').textContent=governingLevel==='critical'?'🔴':'⬆';
+    document.getElementById('confirmIcon').textContent=governingLevel==='critical'?'ð´':'â¬';
     document.getElementById('confirmTitle').textContent='Issue escalated as '+label;
     const notified=[];
     if(governingLevel==='critical'){
-      notified.push('<li>Alec Hodson — email notification sent</li>');
-      notified.push('<li>Emma McIntyre (CCO) — email notification sent</li>');
-      notified.push('<li>Louise Medley (EA) — email notification sent</li>');
-      notified.push('<li>Your Area Manager — email notification sent</li>');
+      notified.push('<li>Alec Hodson â email notification sent</li>');
+      notified.push('<li>Emma McIntyre (CCO) â email notification sent</li>');
+      notified.push('<li>Louise Medley (EA) â email notification sent</li>');
+      notified.push('<li>Your Area Manager â email notification sent</li>');
       document.getElementById('confirmMsg').textContent='A critical alert has been sent. Response target: within 2 hours.';
     } else if(governingLevel==='high'){
-      notified.push('<li>'+routing.tier2+' — email notification sent</li>');
-      notified.push('<li>Louise Medley (EA to Group CEO) — copied</li>');
-      document.getElementById('confirmMsg').textContent='Your Area Manager and the relevant lead have been notified. Response target is 24–48 hours.';
+      notified.push('<li>'+routing.tier2+' â email notification sent</li>');
+      notified.push('<li>Louise Medley (EA to Group CEO) â copied</li>');
+      document.getElementById('confirmMsg').textContent='Your Area Manager and the relevant lead have been notified. Response target is 24â48 hours.';
     } else {
-      notified.push('<li>'+routing.tier2+' — email notification sent</li>');
+      notified.push('<li>'+routing.tier2+' â email notification sent</li>');
       document.getElementById('confirmMsg').textContent='Your Area Manager has been notified. Response target is 3 working days.';
     }
     document.getElementById('notifiedList').innerHTML=notified.join('');
@@ -1764,7 +1765,7 @@ async function renderMyIssues(){
         <td style="font-size:12.5px;">${ds}</td>
         <td style="font-size:12px;color:var(--grey);">&#128172; View</td>
       </tr>`;
-      if(i.desc){html+=`<tr><td colspan="6" style="padding:0 12px 12px;font-size:12.5px;color:var(--grey);">${i.desc.slice(0,180)}${i.desc.length>180?'…':''}</td></tr>`;}
+      if(i.desc){html+=`<tr><td colspan="6" style="padding:0 12px 12px;font-size:12.5px;color:var(--grey);">${i.desc.slice(0,180)}${i.desc.length>180?'â¦':''}</td></tr>`;}
     });
     html+='</tbody></table>';
     el.innerHTML=html;
@@ -1801,7 +1802,7 @@ async function renderAllIssues(){
         <td><span class="badge badge-${i.status}">${i.status.charAt(0).toUpperCase()+i.status.slice(1)}</span></td>
         <td style="font-size:12px;">${ds}</td>
       </tr>`;
-      if(i.desc){html+=`<tr><td colspan="6" style="padding:0 12px 12px;font-size:12px;color:var(--grey);">${i.desc.slice(0,200)}${i.desc.length>200?'…':''}</td></tr>`;}
+      if(i.desc){html+=`<tr><td colspan="6" style="padding:0 12px 12px;font-size:12px;color:var(--grey);">${i.desc.slice(0,200)}${i.desc.length>200?'â¦':''}</td></tr>`;}
     });
     html+='</tbody></table>';
     el.innerHTML=html;
@@ -1846,9 +1847,9 @@ async function renderArchivedIssues(){
         <td style="font-size:12.5px;">${i.catName}</td>
         <td><span class="badge badge-${i.governingRating}">${LEVEL_LABEL[i.governingRating]||i.governingRating}</span></td>
         <td><span class="badge badge-${i.status}">${i.status.charAt(0).toUpperCase()+i.status.slice(1)}</span></td>
-        <td style="font-size:12px;color:var(--amber);">✓ ${ds}</td>
+        <td style="font-size:12px;color:var(--amber);">â ${ds}</td>
       </tr>`;
-      if(i.desc){html+=`<tr style="opacity:0.7;"><td colspan="6" style="padding:0 12px 12px;font-size:12px;color:var(--grey);">${i.desc.slice(0,200)}${i.desc.length>200?'…':''}</td></tr>`;}
+      if(i.desc){html+=`<tr style="opacity:0.7;"><td colspan="6" style="padding:0 12px 12px;font-size:12px;color:var(--grey);">${i.desc.slice(0,200)}${i.desc.length>200?'â¦':''}</td></tr>`;}
     });
     html+='</tbody></table>';
     document.getElementById('archivedIssuesContent').innerHTML=html;
@@ -1880,13 +1881,13 @@ async function generateSummaryReport() {
     const now = new Date();
     const fmt = d => new Date(d).toLocaleDateString('en-GB', {day:'2-digit',month:'short',year:'numeric'});
     const fmtDur = ms => {
-      if(ms < 0) return '—';
+      if(ms < 0) return 'â';
       const h = Math.round(ms/3600000);
       if(h < 48) return h + 'h';
       return Math.round(h/24) + 'd';
     };
 
-    // ── Compute stats ──────────────────────────────────────────────────────
+    // ââ Compute stats ââââââââââââââââââââââââââââââââââââââââââââââââââââââ
     const total = issues.length;
     const open = issues.filter(i => i.status !== 'closed' && !i.archived);
     const closed = issues.filter(i => i.status === 'closed');
@@ -1927,7 +1928,7 @@ async function generateSummaryReport() {
     const bySev = {critical:0, high:0, medium:0, low:0};
     issues.forEach(i => { if(bySev[i.governingRating] !== undefined) bySev[i.governingRating]++; });
 
-    // ── Build email HTML ───────────────────────────────────────────────────
+    // ââ Build email HTML âââââââââââââââââââââââââââââââââââââââââââââââââââ
     const catRows = Object.entries(byCat)
       .sort((a,b) => b[1].total - a[1].total)
       .map(([cat, s]) => `
@@ -1978,7 +1979,7 @@ async function generateSummaryReport() {
     <img src="https://www.completechildcare.co.uk/img/logo.png" style="height:36px;" alt="Complete Childcare Group"/>
   </div>
   <div style="background:#F5EFE2;padding:24px;border-radius:0 0 8px 8px;border:1px solid #D8CDB5;">
-    <h2 style="color:#2A1450;margin:0 0 4px;">Issue Companion — Summary Report</h2>
+    <h2 style="color:#2A1450;margin:0 0 4px;">Issue Companion â Summary Report</h2>
     <p style="color:#888;font-size:13px;margin:0 0 24px;">Generated ${now.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})} at ${now.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}</p>
 
     <!-- KPI strip -->
@@ -2038,7 +2039,7 @@ async function generateSummaryReport() {
 </div>`;
 
     // Send to Alec
-    const subject = '[Issue Companion] Summary Report — ' + now.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+    const subject = '[Issue Companion] Summary Report â ' + now.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
     await sendEmail('alec.hodson@completechildcare.co.uk', subject, emailHtml);
     if(btn){ btn.innerHTML = "<span class='sc-icon'>&#9989;</span><span class='sc-label'>Report sent</span>"; setTimeout(()=>{ btn.disabled=false; btn.innerHTML = "<span class='sc-icon'>&#128233;</span><span class='sc-label'>Email summary report<span class='sc-sub'>Management only</span></span>"; }, 3000); }
   } catch(e) {
@@ -2076,7 +2077,7 @@ async function renderDashboard(){
       if(!sorted.length){barEl.innerHTML='<p style="font-size:13px;color:var(--grey);">No issues logged yet.</p>';}
       else barEl.innerHTML=sorted.map(([cat,n])=>`
         <div class="bar-row">
-          <span class="lbl">${cat.length>22?cat.slice(0,22)+'…':cat}</span>
+          <span class="lbl">${cat.length>22?cat.slice(0,22)+'â¦':cat}</span>
           <div class="bar-track"><div class="bar-fill" style="width:${Math.round(n/max*100)}%"></div></div>
           <span class="val">${n}</span>
         </div>`).join('');
@@ -2088,9 +2089,9 @@ async function renderDashboard(){
       else critEl.innerHTML=highAndCrit.map(i=>`
         <div style="padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;cursor:pointer;" onclick="openIssueDetail('${i.id}','dashboard')">
           <span class="badge badge-${i.governingRating}" style="margin-right:8px;">${LEVEL_LABEL[i.governingRating]}</span>
-          <strong>${i.catName}</strong> — ${i.nursery}
+          <strong>${i.catName}</strong> â ${i.nursery}
           <span style="color:var(--grey);margin-left:10px;font-size:12px;">${new Date(i.createdAt).toLocaleDateString('en-GB')}</span>
-          <div style="color:var(--grey);margin-top:4px;font-size:12.5px;">${i.desc?i.desc.slice(0,120)+'…':''}</div>
+          <div style="color:var(--grey);margin-top:4px;font-size:12.5px;">${i.desc?i.desc.slice(0,120)+'â¦':''}</div>
         </div>`).join('');
     }
   } catch(e){
@@ -2117,7 +2118,7 @@ async function openIssueDetail(issueId, fromPage){
       getCommentsForIssue(issueId)
     ]);
     if(!issue){ detailContent.innerHTML='<p style="color:var(--red);">Issue not found.</p>'; return; }
-    document.getElementById('detailEyebrow').textContent = issue.catName + ' — ' + issue.nursery;
+    document.getElementById('detailEyebrow').textContent = issue.catName + ' â ' + issue.nursery;
     document.getElementById('detailTitle').textContent = issue.id.slice(-8);
     renderDetailView(issue, comments);
   } catch(e){
@@ -2163,7 +2164,7 @@ function renderDetailView(issue, comments){
         <div class="thread-meta">
           <span><strong>Logged by:</strong> ${issue.loggedBy}</span>
           <span><strong>Date:</strong> ${d}</span>
-          <span><strong>Zone:</strong> ${issue.zone||'—'}</span>
+          <span><strong>Zone:</strong> ${issue.zone||'â'}</span>
         </div>
       </div>
     </div>
@@ -2224,15 +2225,15 @@ async function postReply(issueId){
     if(issue){
       let notifyEmail = '';
       if(isManager){
-        // Manager replied — notify the nursery manager who submitted
+        // Manager replied â notify the nursery manager who submitted
         notifyEmail = issue.loggedByEmail;
       } else {
-        // Nursery manager replied — notify the relevant AM + compliance
+        // Nursery manager replied â notify the relevant AM + compliance
         const amEmail = issue.zone==='BlueWater' ? 'pav.bilkhu@completechildcare.co.uk' : 'Emma.McIntyre@completechildcare.co.uk';
         notifyEmail = amEmail;
       }
       if(notifyEmail){
-        const subject = `[Issue Companion] New response on issue ${issue.id.slice(-8)} — ${issue.catName} — ${issue.nursery}`;
+        const subject = `[Issue Companion] New response on issue ${issue.id.slice(-8)} â ${issue.catName} â ${issue.nursery}`;
         const extra = `<strong>${comment.authorName}</strong> has added a response:<br/><br/><em>${text.replace(/\n/g,'<br/>')}</em>`;
         await sendEmail(notifyEmail, subject, issueEmailBody(issue, extra));
       }
@@ -2298,20 +2299,20 @@ async function confirmCriticalEscalation(){
     const ref=issue.id;
     const catTile=document.querySelector('.cat-tile.selected');
     const catName=catTile?catTile.getAttribute('data-name'):'Unspecified';
-    const subject='CRITICAL ISSUE ALERT — '+nursery+' — '+catName+' ['+ref.slice(-6)+']';
+    const subject='CRITICAL ISSUE ALERT â '+nursery+' â '+catName+' ['+ref.slice(-6)+']';
     const extra='<strong style="color:#B71C1C;">CRITICAL ALERT</strong><br/>'+note+'<br/><br/>Response required within 2 hours.';
     await sendEmail(
       ['alec.hodson@completechildcare.co.uk','Emma.McIntyre@completechildcare.co.uk','louise.medley@completechildcare.co.uk'],
       subject, issueEmailBody(issue, extra)
     );
     // Also open Teams links as backup
-    const teamsMsg=encodeURIComponent('🔴 CRITICAL ISSUE ALERT — '+nursery+'\nCategory: '+catName+' | Ref: '+ref.slice(-6)+'\nNote: '+note+'\nResponse required within 2 hours.');
+    const teamsMsg=encodeURIComponent('ð´ CRITICAL ISSUE ALERT â '+nursery+'\nCategory: '+catName+' | Ref: '+ref.slice(-6)+'\nNote: '+note+'\nResponse required within 2 hours.');
     setTimeout(()=>window.open('https://teams.microsoft.com/l/chat/0/0?users=alec.hodson@completechildcare.co.uk&message='+teamsMsg,'_blank'),400);
     setTimeout(()=>window.open('https://teams.microsoft.com/l/chat/0/0?users=Emma.McIntyre@completechildcare.co.uk&message='+teamsMsg,'_blank'),1200);
-    document.getElementById('confirmIcon').textContent='🔴';
+    document.getElementById('confirmIcon').textContent='ð´';
     document.getElementById('confirmTitle').textContent='Critical alert sent';
     document.getElementById('confirmMsg').textContent='Email alerts sent to Alec Hodson, Emma McIntyre and Louise Medley. Teams messages opened as backup. Reference: '+ref.slice(-6);
-    document.getElementById('notifiedList').innerHTML='<li>Alec Hodson — email sent</li><li>Emma McIntyre (CCO) — email sent</li><li>Louise Medley (EA) — email sent</li><li>Teams messages opened</li><li>Issue logged to shared record</li>';
+    document.getElementById('notifiedList').innerHTML='<li>Alec Hodson â email sent</li><li>Emma McIntyre (CCO) â email sent</li><li>Louise Medley (EA) â email sent</li><li>Teams messages opened</li><li>Issue logged to shared record</li>';
     const screen=document.getElementById('confirmScreen');
     screen.style.display='block'; screen.classList.add('show');
     screen.scrollIntoView({behavior:'smooth',block:'start'});
@@ -2346,9 +2347,9 @@ function handleSearch(val){
   el.style.display = 'block';
 
   if(scored.length === 0){
-    // No match — show all categories as pills so user can still pick quickly
+    // No match â show all categories as pills so user can still pick quickly
     el.innerHTML = `<div class="sr-no-match">
-      <p>No exact match found for <strong>"${val.trim()}"</strong> — select the most relevant category below, or describe your issue in more detail.</p>
+      <p>No exact match found for <strong>"${val.trim()}"</strong> â select the most relevant category below, or describe your issue in more detail.</p>
       <div class="sr-cats">${SEARCH_KB.slice(0,8).map(e=>`
         <div class="sr-cat-pill" onclick="applySearchHint('${e.cat}')">${e.title}</div>`).join('')}
       </div>
@@ -2361,7 +2362,7 @@ function handleSearch(val){
   el.innerHTML = top.map((m,i)=>`
     <div class="sr-card${i===0?' sr-best':''}" onclick="applySearchHint('${m.cat}')">
       <div class="sr-header">
-        <span class="sr-cat-badge badge-0${m.cat.slice(-1)}">${m.cat} — ${CAT_NAMES[m.cat]}</span>
+        <span class="sr-cat-badge badge-0${m.cat.slice(-1)}">${m.cat} â ${CAT_NAMES[m.cat]}</span>
         ${i===0?'<span style="font-size:11px;font-weight:700;color:var(--amber);margin-left:auto;">Best match</span>':''}
       </div>
       <div class="sr-tip">${m.tip}</div>
@@ -2378,11 +2379,11 @@ function applySearchHint(catId){
 }
 
 /* ================================================================
-   INIT — simple passcode auth (no external dependencies)
+   INIT â simple passcode auth (no external dependencies)
    ================================================================ */
 
 /* ================================================================
-   AUTH — MSAL-first, manual picker fallback
+   AUTH â MSAL-first, manual picker fallback
    ================================================================ */
 
 
@@ -2390,7 +2391,7 @@ function applySearchHint(catId){
 async function msalLoginWithTeamsFallback(scopes, loginHint) {
   const inTeams = typeof microsoftTeams !== 'undefined' && window.parent !== window;
   if (inTeams) {
-    // Teams blocks popups — use redirect instead
+    // Teams blocks popups â use redirect instead
     await msalInstance.loginRedirect({ scopes, loginHint, prompt: 'select_account', redirectUri: 'https://alechodson.github.io/issue-companion/' });
     return null; // page will redirect, no return value
   } else {
@@ -2404,7 +2405,7 @@ async function msalSignIn() {
   if(statusEl) statusEl.textContent = 'Signing in with Microsoft...';
   if(errEl) errEl.style.display = 'none';
   try {
-    if(!msalInstance) throw new Error('Auth not ready — please wait a moment and try again.');
+    if(!msalInstance) throw new Error('Auth not ready â please wait a moment and try again.');
     const loginHint = SESSION && SESSION.email ? SESSION.email : undefined;
     const inTeams = typeof microsoftTeams !== 'undefined' && window.parent !== window;
     let resp;
@@ -2428,10 +2429,10 @@ async function msalSignIn() {
       } catch(e){ console.warn('[MSAL] ssoSilent failed:', e.message); resp = null; }
     }
 
-    // Step 3: Interactive — redirect in Teams, popup in browser
+    // Step 3: Interactive â redirect in Teams, popup in browser
     if(!resp){
       if(inTeams){
-        // In Teams, loginRedirect/loginPopup both fail — try to get Teams UPN and match identity
+        // In Teams, loginRedirect/loginPopup both fail â try to get Teams UPN and match identity
         try {
           await teamsInitializeWithTimeout();
           const ctx = await microsoftTeams.app.getContext();
@@ -2449,8 +2450,8 @@ async function msalSignIn() {
             }
           }
         } catch(e){ console.warn('[MSAL] Teams identity fallback failed:', e.message); }
-        // If Teams identity match also failed, show manual picker — do NOT redirect
-        if(statusEl) statusEl.textContent = 'Auto sign-in unavailable in Teams — please select your name below.';
+        // If Teams identity match also failed, show manual picker â do NOT redirect
+        if(statusEl) statusEl.textContent = 'Auto sign-in unavailable in Teams â please select your name below.';
         populateIdentitySelect();
         return;
       } else {
@@ -2463,7 +2464,7 @@ async function msalSignIn() {
     tokenExpiry = resp.expiresOn ? resp.expiresOn.getTime() : Date.now()+3600000;
     const user = matchUserByEmail(resp.account.username);
     SESSION = user || (() => {
-        // No exact match — build a best-guess session from the M365 account
+        // No exact match â build a best-guess session from the M365 account
         const fallbackEmail = resp.account.username;
         const fallbackName = resp.account.name;
         // Try matching by name as a last resort
@@ -2512,7 +2513,7 @@ function clearIdentity() {
   populateIdentitySelect();
 }
 
-// ── INIT ──────────────────────────────────────────────────────────────────────
+// ââ INIT ââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ
 (async function(){
   // 1. Check stored session
   try {
@@ -2538,7 +2539,7 @@ function clearIdentity() {
       await msalInstance.handleRedirectPromise();
     } catch(e){}
 
-    // Try Teams SSO — get UPN from Teams context, match against user list
+    // Try Teams SSO â get UPN from Teams context, match against user list
     if(typeof microsoftTeams !== 'undefined' && isInTeamsFrame()){
       try {
         await teamsInitializeWithTimeout();
@@ -2551,7 +2552,7 @@ function clearIdentity() {
             graphToken = resp.accessToken;
             tokenExpiry = resp.expiresOn ? resp.expiresOn.getTime() : Date.now()+3600000;
             console.log('[INIT] Got token via Teams ssoSilent');
-          } catch(e){ console.warn('[INIT] Teams ssoSilent failed (expected) — using identity-only sign-in:', e.message); }
+          } catch(e){ console.warn('[INIT] Teams ssoSilent failed (expected) â using identity-only sign-in:', e.message); }
 
           // Step B: Whether or not we got a token, match the Teams UPN to a known user
           // This allows sign-in in Teams even when MSAL interactive auth is blocked
@@ -2584,7 +2585,7 @@ function clearIdentity() {
       }
     }
 
-    // Try silent SSO using the browser's own Microsoft 365 session — this works even on a user's
+    // Try silent SSO using the browser's own Microsoft 365 session â this works even on a user's
     // very first visit, with no prior sign-in to this app, as long as they are already signed in
     // to Microsoft 365 somewhere in this browser (Outlook on the web, Office.com, another M365 tab,
     // etc.). This is what lets the app find their identity automatically instead of requiring the
@@ -2598,8 +2599,8 @@ function clearIdentity() {
           const user = matchUserByEmail(resp.account.username);
           if(user) SESSION = user;
         }
-        console.log('[INIT] Got token via browser ssoSilent — existing M365 session detected automatically');
-      } catch(e){ console.warn('[INIT] Browser ssoSilent failed — no existing M365 session detected in this browser:', e.message); }
+        console.log('[INIT] Got token via browser ssoSilent â existing M365 session detected automatically');
+      } catch(e){ console.warn('[INIT] Browser ssoSilent failed â no existing M365 session detected in this browser:', e.message); }
     }
   }
 
@@ -2616,7 +2617,7 @@ function clearIdentity() {
     return;
   }
 
-  // 4. No session — show modal with populated picker
+  // 4. No session â show modal with populated picker
   populateIdentitySelect();
   document.getElementById('identityModal').classList.add('active');
 
@@ -2687,7 +2688,7 @@ async function toggleArchiveIssue(issueId){
   title="Open Issue Companion Support in Teams"
   onmouseover="this.style.transform='scale(1.1)'" 
   onmouseout="this.style.transform='scale(1)'">
-  💬
+  ð¬
 </button>
 
 <script>
