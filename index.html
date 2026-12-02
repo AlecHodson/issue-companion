@@ -1081,12 +1081,22 @@ function isInTeamsFrame(){
 // Teams SDK's app.initialize() can hang indefinitely if there is no real Teams host to answer the
 // handshake (e.g. the app was opened directly in a browser tab). Always race it against a timeout
 // so startup and sign-in can never stall waiting on it.
-function teamsInitializeWithTimeout(ms){
-  ms = ms || 3000;
-  return Promise.race([
-    microsoftTeams.app.initialize(),
-    new Promise(function(_, reject){ setTimeout(function(){ reject(new Error('Teams initialize timed out')); }, ms); })
-  ]);
+async function teamsInitializeWithTimeout() {
+  return new Promise((resolve) => {
+    const timeout = setTimeout(() => resolve(false), 8000);
+    try {
+      microsoftTeams.app.initialize().then(() => {
+        clearTimeout(timeout);
+        resolve(true);
+      }).catch(() => {
+        clearTimeout(timeout);
+        resolve(false);
+      });
+    } catch {
+      clearTimeout(timeout);
+      resolve(false);
+    }
+  });
 }
 // Initialise MSAL â localStorage-backed, Teams-aware
 var msalInstance = null;
